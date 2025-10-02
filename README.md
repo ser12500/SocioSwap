@@ -1,3 +1,6 @@
+SocioSwap - Gamified Social Trading Pool on Uniswap v4 and Unichain
+
+
 # Uniswap v4 Hook Template
 
 **A template for writing Uniswap v4 Hooks 🦄**
